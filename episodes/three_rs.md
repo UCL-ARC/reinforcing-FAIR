@@ -41,7 +41,7 @@ Access the worksheet:[PDF worksheet](images/3RsDefinitionsWorksheet.pdf)
 
 ### Definitions
 
-
+![Image representing term defintions for reproducible, replicable, robust and generalisable](images/3RsDefinitions.png)
 
 A result is **reproducible** when the same analysis steps performed on the same dataset consistently produces the same answer.
 
