@@ -1,4 +1,4 @@
----
+ ---
 title: "Introduction: FAIR, Open Science and Research Integrity"
 teaching: 10 # teaching time in minutes
 exercises: 30 # exercise time in minutes
@@ -51,7 +51,7 @@ The FAIR principles, first published in 2016, contain guidelines for good data m
 - Reusable
   - data are well documented and curated and provide rich information about the context of data creation. The data should conform to community standards and include clear terms and conditions on how the data may be accessed and reused, preferably by applying machine-readable standard licences.
 
-There are several[guiding principles](https://www.gofair.foundation/fair-principles), alongside the 4 overarching principles. 
+There are several [guiding principles](https://www.gofair.foundation/fair-principles), alongside the 4 overarching principles. 
 
 In the context of FAIR data is defined as all kinds of digital objects that are produced in research: research data in the strictest sense, code, software, presentations, etc.
 
@@ -119,10 +119,10 @@ In pairs:
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Use `.md` files for episodes when you want static content
-- Use `.Rmd` files for episodes when you need to generate output
-- Run `sandpaper::check_lesson()` to identify any issues with your lesson
-- Run `sandpaper::build_lesson()` to preview your lesson locally
+- FAIR: Findable, Accessible, Interoperable and Reproducible
+- FAIR Principles do not just apply to data
+- FAIR can support research integrity
+- Although there are ovelaps, FAIR is not equal to Open
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
