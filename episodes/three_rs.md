@@ -24,21 +24,32 @@ exercises: 30 # exercise time in minutes
 
 To be added
 
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
-
-Inline instructor notes can help inform instructors of timing challenges
-associated with the lessons. They appear in the "Instructor View"
-
-::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Match terms to definitions
 
-This activity should take 10 minutes
+This activity should take 5 minutes. Put the correct term in the corresponding quadrant on the grid.
 
+The match the terms challenge could be a paper exercise or an online exercise.
+
+The online exercise: [H5P activity](https://uclarceducation.h5p.com/content/1293092971026149167)
+
+Access the worksheet:[PDF worksheet](images/3RsDefinitionsWorksheet.pdf)
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
+
+### Definitions
+
+
+
+A result is **reproducible** when the same analysis steps performed on the same dataset consistently produces the same answer.
+
+A result is **replicable** when the same analysis performed on different datasets produces qualitatively similar answers.
+
+A result is **robust** when the same dataset is subjected to different analysis workflows to answer the same research question (for example one pipeline written in R and another written in Python) and a qualitatively similar or identical answer is produced. Robust results show that the work is not dependent on the specificities of the programming language chosen to perform the analysis.
+
+Combining replicable and robust findings allow us to form **generalisable** results. Note that running an analysis on a different software implementation and with a different dataset does not provide generalised results. There will be many more steps to know how well the work applies to all the different aspects of the research question. Generalisation is an important step towards understanding that the result is not dependent on a particular dataset nor a particular version of the analysis pipeline.
 
 ## Revisit Honesty and Transparency
 
@@ -49,7 +60,7 @@ Update with text
 
 ::::::::::::::::::::::::::::::::::::: discussion 
 
-## DDiscussion - 3Rs and research integrity
+## Discussion - 3Rs and research integrity
 
 This activity should take 10 minutes
 
