@@ -1,7 +1,7 @@
 ---
 title: "The 3 Rs: Reproducibility, replication and robustness"
-teaching: 10 # teaching time in minutes
-exercises: 30 # exercise time in minutes
+teaching: 15 # teaching time in minutes
+exercises: 25 # exercise time in minutes
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
