@@ -81,8 +81,6 @@ In 2016 Nature surveyed 1500 scientists. Of those surveyed, more than 70% of had
 
 - [1,500 scientists lift the lid on reproducibility](https://www.nature.com/articles/533452a)
 
-Concerns remain about reproducibility and replication. September 2026 Psychology Today published the article "Replication Crisis". 
-
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Bouncing - factors leading to a lack of reproducibility
@@ -95,7 +93,7 @@ Invite learners to respond. The answer given is developed as it is “bounced”
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-### Contributing factors to irreproducibility and boosting activities
+Concerns remain about reproducibility and replication. September 2026 Psychology Today published the article "Replication Crisis". 
 
 ![Factors contributing to irreproducible research ](images/NaturePoorReproFactors.png)
 ![Factors to boost reproducible research](images/NatureReproFixOptions.png)
