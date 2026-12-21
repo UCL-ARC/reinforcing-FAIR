@@ -101,6 +101,14 @@ e.g. by providing the answer to a commonly-asked question.
 
 ## Research Integrity
 
+The UK Research Integrity Office (UKRIO) is an independent charity dedicated to safeguarding and advancing research integrity. They work across all sectors where research takes place: from higher education, the NHS, industry, charities, government bodies and beyond.
+
+UKRIO defines research integrity as  all of the factors that underpin good research practice and promote trust and confidence in the research process. The [UK Concordat to support Research Integrity (2025)](https://ukrio.org/ukrio-resources/introduction-to-the-concordat-to-support-research-integrity/) sets out five principles for research integrity:: Honesty, Rigour, Transparency and open communication, Care and respect, and Accountability. 
+
+![Five components of the UKRIO framework](images/WhatisRI.png)
+
+Read more: [UKRIO - What is research integrity](https://ukrio.org/research-integrity/what-is-research-integrity/)
+
 ::::::::::::::::::::::::::::::::::::: discussion 
 
 ## Discussion - How does FAIR and Open science support research integrity?
@@ -111,6 +119,7 @@ In pairs:
 - spend 2 minutes thinking about what FAIR means to you
 - spend 5 minutes discussing with your partner
 - share back your definition to the group
+
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
