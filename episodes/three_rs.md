@@ -7,7 +7,7 @@ exercises: 30 # exercise time in minutes
 :::::::::::::::::::::::::::::::::::::: questions 
 
 - Why should I care about reproducibility, replication and robustness?
-- What is the replication crisis?
+- What are the reproducibility and replication crises?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -15,7 +15,7 @@ exercises: 30 # exercise time in minutes
 
 - Define reproducibility, replication and robustness (3Rs) in the context of research
 - Describe how the 3Rs relate to research integrity
-- Describe the reproducibility crisis
+- Describe the reproducibility and replication crises
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -75,18 +75,32 @@ If we are able to reproduce or replicate the result, then there is rigour in our
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-## Introduction to reproducibility crisis
+## Introduction to reproducibility and replication crises
 
+In 2016 Nature surveyed 1500 scientists. Of those surveyed, more than 70% of had tried and failed to reproduce another scientist's experiments, and more than half had failed to reproduce their own experiments. Common activities undertaken to improve reproducibility have been to improve documentation and standardise experimental procedures. When asked about what lead to problems around reproducibility, more than 60% of respondents said that each of two factors — pressure to publish and selective reporting — always or often contributed. More than half pointed to insufficient replication in the lab, poor oversight or low statistical power. A smaller proportion pointed to obstacles such as variability in reagents or the use of specialised techniques that are difficult to repeat.
 
+- [1,500 scientists lift the lid on reproducibility](https://www.nature.com/articles/533452a)
+
+Concerns remain about reproducibility and replication. September 2026 Psychology Today published the article "Replication Crisis". 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Bouncing - factors leading to lack of reproducibility
+## Bouncing - factors leading to a lack of reproducibility
 
 This activity should take a maximum of  10 minutes
 
+Question: What factors can lead to a lack of reproducibility
+
+Invite learners to respond. The answer given is developed as it is “bounced” around the room for input from different students.  This will enable them to build on understanding and have students develop strong reasoning out of misconceptions. For example: “Aziz, what do you think of Sandra’s answer?” “Sandra, […]
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
+
+### Contributing factors to irreproducibility and boosting activities
+
+![Factors contributing to irreproducible research ](images/NaturePoorReproFactors.png)
+![Factors to boost reproducible research](images/NatureReproFixOptions.png)
+
+Images from: [1,500 scientists lift the lid on reproducibility](https://www.nature.com/articles/533452a)
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
