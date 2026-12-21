@@ -93,7 +93,9 @@ Invite learners to respond. The answer given is developed as it is “bounced”
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-Concerns remain about reproducibility and replication. September 2026 Psychology Today published the article "Replication Crisis". 
+Concerns remain about reproducibility and replication. September 2026 Psychology Today published the article "Replication Crisis". There have been concerns for a number of years on how some data are collected, analysed, and reported, alongside concerns that certain types of priming, physical poses, and other simple interventions could affect behaviour in surprising or beneficial ways. Within the Psychology community there has been a call for to include greater transparency in the study planning and data analysis, more routine follow-up testing of results to make sure they can be reliably observed, and study designs that are well-suited to the scientific questions at hand.
+
+Read more: [Psychology Today - Replication Crisis](https://www.psychologytoday.com/gb/basics/replication-crisis)
 
 ![Factors contributing to irreproducible research ](images/NaturePoorReproFactors.png)
 ![Factors to boost reproducible research](images/NatureReproFixOptions.png)
@@ -102,7 +104,5 @@ Images from: [1,500 scientists lift the lid on reproducibility](https://www.natu
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Use `.md` files for episodes when you want static content
-- Use `.Rmd` files for episodes when you need to generate output
-- Run `sandpaper::check_lesson()` to identify any issues with your lesson
-- Run `sandpaper::build_lesson()` to preview your lesson locally
+- There are long standing concerns across a range of disciplines regarding reproducibility and replication
+- Lack of transparency and rigour in research processes are factors in irreproducible results
