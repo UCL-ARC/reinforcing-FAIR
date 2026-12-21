@@ -23,14 +23,7 @@ exercises: 30 # exercise time in minutes
 
 ## Introduction
 
-To be added
-
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
-
-Inline instructor notes can help inform instructors of timing challenges
-associated with the lessons. They appear in the "Instructor View"
-
-::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+The aim of this course is to explore what the FAIR Principles mean in practice for you and your research. We will consider what FAIR means for data, software and methods. What good looks like and what actions you can take to embed FAIR in your working practices.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -85,17 +78,19 @@ The Turing Way project illustration by Scriberia. Used under a CC-BY 4.0 licence
 
 ## Discussion - Similarities and differences between Open Science and FAIR
 
+This activity should take 10 minutes
+
+Group discussion questions:
+- Where do FAIR and Open Science overlap?
+- What are the fundamental differences?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::: callout
+::::::::::::::::::::::::::::::::::::: instructor
 
-FAIR is not equal to Open
+Here it is important to emphasise that FAIR is not equal to Open. Data and software can be closed and FAIR.
 
-They are sometimes used to emphasise particularly important points
-but are also used in some lessons to present "asides": 
-content that is not central to the narrative of the lesson,
-e.g. by providing the answer to a commonly-asked question.
+We can think of FAIR as being practices that help our future selves or our teams if someone was unexpectedly unavailable to continue working on a project. 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
