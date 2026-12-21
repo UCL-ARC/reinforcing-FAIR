@@ -53,24 +53,29 @@ A result is **robust** when the same dataset is subjected to different analysis 
 
 Combining replicable and robust findings allow us to form **generalisable** results. Note that running an analysis on a different software implementation and with a different dataset does not provide generalised results. There will be many more steps to know how well the work applies to all the different aspects of the research question. Generalisation is an important step towards understanding that the result is not dependent on a particular dataset nor a particular version of the analysis pipeline.
 
-## Revisit Transparency and rigour
+::::::::::::::::::::::::::::::::::::: challenge 
 
-Update with text
-
-
-
-
-::::::::::::::::::::::::::::::::::::: discussion 
-
-## Discussion - 3Rs and research integrity
+## Think, Pair, Share - 3Rs and research integrity
 
 This activity should take 10 minutes
 
+1. Spend 2 minutes considering how the terms reproducible, replicable, robust and generalisable intersect with the 5 dimensions of research
+2. Share your thoughts with your partner, you will have 2 minutes each
+3. Share back your thoughts to the group
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::: callout 
 
-## Introduction to replication crisis & retraction rates
+## Revisiting transparency and rigour
+
+To promote trust and confidence in research and research outputs we should be transparent in our workflow. We should report our full methods and where possible we should share data, code and materials. If we have the methods and the original data, we should be able to reproduce the result.
+
+If we are able to reproduce or replicate the result, then there is rigour in our analysis process. Robustness should also be considered through the lens of rigour.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+## Introduction to reproducibility crisis
 
 
 
@@ -78,7 +83,7 @@ This activity should take 10 minutes
 
 ## Bouncing - factors leading to lack of reproducibility
 
-This activity should take 10 minutes
+This activity should take a maximum of  10 minutes
 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
