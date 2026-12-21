@@ -53,7 +53,7 @@ A result is **robust** when the same dataset is subjected to different analysis 
 
 Combining replicable and robust findings allow us to form **generalisable** results. Note that running an analysis on a different software implementation and with a different dataset does not provide generalised results. There will be many more steps to know how well the work applies to all the different aspects of the research question. Generalisation is an important step towards understanding that the result is not dependent on a particular dataset nor a particular version of the analysis pipeline.
 
-## Revisit Honesty and Transparency
+## Revisit Transparency and rigour
 
 Update with text
 
@@ -69,11 +69,6 @@ This activity should take 10 minutes
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::: callout
-
-
-
-::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## Introduction to replication crisis & retraction rates
 
