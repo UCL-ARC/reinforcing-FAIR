@@ -6,9 +6,8 @@ exercises: 30 # exercise time in minutes
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- tbc
-- tbc
-- tbc
+- Why should I care about reproducibility, replication and robustness?
+- What is the replication crisis?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -22,8 +21,11 @@ exercises: 30 # exercise time in minutes
 
 ## Introduction
 
-To be added
+When talking about research, reproducibility and the reproducibility crisis is often discussed. 
 
+What does it mean for a result to be reproducible, and is that enough?
+
+Is this section we will explore the definition of the terms reproducibility, replication, robustness and generalisability, and how they intersect with research integrity. 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
