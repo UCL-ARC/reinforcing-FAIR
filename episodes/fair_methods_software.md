@@ -23,10 +23,29 @@ exercises: 30 # exercise time in minutes
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-## Honesty and FAIR methods
+## Transparency and FAIR methods
 
-To be added
+Earlier we discussed how a lack of transparency can reduce the reproducibility of both an experimental process and results. In her lightening talk at the 2025 Festival of the Hidden Ref Emma Ganley spoke about how the sharing of research methods of foundational to reproducibility and rigour by enabling others to verify, adapt, or build upon research.
 
+[Watch Emma Ganley's Lightening talk - 5 mins](https://www.youtube.com/watch?v=EQ_Add2dEPw&t=2118s)
+
+Clearly defined and maintained experimental protocols and the use of electronic lab notebooks can aid transparency and reproducibility.
+
+In addition to recording what we have done, we can also document what we intend to do. By predefining how we intend to analyse our results, we can reduce the risk of [p-hacking](https://embassy.science/wiki/Theme:6b584d4e-2c9d-4e27-b370-5fbdb983ab46) or being guiding by our interaction with Gen AI enabled research tools.
+
+Pre-registration 
+
+::::::::::::::::::::::::::::::::::::: instructor
+
+Here you may choose to discuss auto-tagging in qualitative text analysis - this may not align with the original aims.
+
+In addition, if the researcher is bouncing ideas with a LLM around data analysis, it may suggest tests that are not aligned with 
+the study aims or an analysis the researcher does not understand.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+- Learn more about p-hacking: [Video: Lies, damn lies and statistics (20mins)](https://www.youtube.com/watch?v=Et9pORQHR2A)
+- [Head ML, Holman L, Lanfear R, Kahn AT, Jennions MD. The extent and consequences of p-hacking in science. PLoS Biol. 2015 Mar 13;13(3):e1002106. doi: 10.1371/journal.pbio.1002106. PMID: 25768323; PMCID: PMC4359000.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4359000/)
 
 ::::::::::::::::::::::::::::::::::::: discussion 
 
@@ -43,7 +62,7 @@ To add
 
 ::::::::::::::::::::::::::::::::::::: discussion 
 
-## Discussion: How does is FAIR software different to FAIR data?
+## Discussion: How is FAIR software different to FAIR data?
 
 This activity should take 10 minutes
 
