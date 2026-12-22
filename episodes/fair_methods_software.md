@@ -67,16 +67,11 @@ Ask each pair/small group to share one thing that stands out to them re: preregi
 
 ## Why make software FAIR?
 
-Software can play multiple roles in the research process. It can be a key part of our methodology, data analysis process or data visualisation tooling. Changes in software versions, packages and compiler capabilities can change software behaviour or its ability to run over time. 
+Software can play multiple roles in the research process. It can be a key part of our methodology, data analysis process or data visualisation tooling. Changes in software versions, packages and compiler capabilities can change software behaviour or its ability to run over time. Additionally, changes in computing hardware and for machine learning algorithms, seeds, can also impact calculations undertaken.
 
-::::::::::::::::::::::::::::::::::::: discussion 
+It is important to properly document versions of programming languages and packages used, alongside information about the hardware on which it was developed to enable reproduction. Version control can be used to help you keep track of changes to software over time, and good commit messages outline why those changes were made. This enables transparency and the ability to rollback to previous versions of the software.
 
-## Discussion: How is FAIR software different to FAIR data?
-
-This activity should take 10 minutes
-
-
-::::::::::::::::::::::::::::::::::::::::::::::::
+Software can be formally versioned, and/or packaged, receiving a DOI for that specific version. This can then be referred to in publications and protocols. In some instances it can be beneficial to share a container with the specific software setup alongside a publication, enabling long term reproducibility.
 
 ## FAIR software checklist
 
