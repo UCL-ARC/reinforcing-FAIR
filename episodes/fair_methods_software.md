@@ -53,6 +53,11 @@ the study aims or an analysis the researcher does not understand.
 
 This activity should take 10 minutes
 
+Spend a few minutes reviewing the OSF guidance on [Effective Practices for a Rigorous Preregistration](https://help.osf.io/article/330-welcome-to-registrations#Effective-Practices-for-a-Rigorous-Preregistration-9U3pG)
+
+In pairs or small groups, discuss the pros and cons of preregistration.
+
+Ask each pair/small group to share one thing that stands out to them re: preregistration.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
