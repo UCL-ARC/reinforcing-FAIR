@@ -73,37 +73,87 @@ It is important to properly document versions of programming languages and packa
 
 Software can be formally versioned, and/or packaged, receiving a DOI for that specific version. This can then be referred to in publications and protocols. In some instances it can be beneficial to share a container with the specific software setup alongside a publication, enabling long term reproducibility.
 
-## FAIR software checklist
+## FAIR software checklists
 
-Todd 
+In May 2022 the Research Data Alliance (RDA) published the FAIR Principles for Research Software (FAIR4RS Principles), these are amendment of the FAIR principles which are usually applied to data for software. 
 
+The FAIR4RS Principles:
+**F: Software, and its associated metadata, is easy for both humans and machines to find.**
+- F1. Software is assigned a globally unique and persistent identifier.
+  - F1.1. Components of the software representing levels of granularity are assigned distinct identifiers.
+  - F1.2. Different versions of the software are assigned distinct identifiers.
+- F2. Software is described with rich metadata.
+- F3. Metadata clearly and explicitly include the identifier of the software they describe.
+- F4. Metadata are FAIR, searchable and indexable.
+**A: Software, and its metadata, is retrievable via standardized protocols.**
+- A1. Software is retrievable by its identifier using a standardized communications protocol.
+  - A1.1. The protocol is open, free, and universally implementable.
+  - A1.2. The protocol allows for an authentication and authorization procedure, where necessary.
+- A2. Metadata are accessible, even when the software is no longer available.
+**I: Software interoperates with other software by exchanging data and/or metadata, and/or
+through interaction via application programming interfaces (APIs), described through
+standards.**
+- I1. Software reads, writes and exchanges data in a way that meets domain-relevant community standards.
+- I2. Software includes qualified references to other objects.
+**R: Software is both usable (can be executed) and reusable (can be understood, modified, built
+upon, or incorporated into other software).**
+- R1. Software is described with a plurality of accurate and relevant attributes.
+  - R1.1. Software is given a clear and accessible license.
+  - R1.2. Software is associated with detailed provenance.
+- R2. Software includes qualified references to other software.
+- R3. Software meets domain-relevant community standards.
 
+Chue Hong, N. P., Katz, D. S., Barker, M., Lamprecht, A.-L., Martinez, C., Psomopoulos, F. E., Harrow, J., Castro, L. J., Gruenpeter, M., Martinez, P. A., Honeyman, T., Struck, A., Lee, A., Loewe, A., van Werkhoven, B., Jones, C., Garijo, D., Plomp, E., Genova, F., … RDA FAIR4RS WG. (2022). FAIR Principles for Research Software (FAIR4RS Principles) (Version 1.0). Zenodo. [https://doi.org/10.15497/RDA00068](https://doi.org/10.15497/RDA00068)
+
+This had led in recent years to a range of checklists being developed for evaluating the FAIRness of software. 
+
+- [TU Delft: FAIR checklist for research software](https://tu-delft-dcc.github.io/docs/software/fair_software/checklist.html)
+- [Netherlands eScience Center and Australian Research Data Commons: FAIR software checklist](https://fairsoftwarechecklist.net/v0.2/)
+- [{RSQ}Kit: Adopting FAIR research software practices](https://everse.software/RSQKit/fair_rs)
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Evaluate a repo?
+## Evaluating the FAIRness of a project
 
 This activity should take 10 minutes
 
+Using a one of the checklists or command line tools evaluate the FAIRness of:
+
+[eScience Center - matchms](https://github.com/matchms/matchms) - Matchms is an open-source Python package to import, process, clean, and compare mass spectrometry data.
+
+Or you can choose a code base that you regularly use for your work.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-
-## Open software and Transparency
+FAIR practices are easier to embed from the start of a project, than to retro fit to projects. However, there are some actions that everyone can take to make methods and software more user friendly for future selves and our colleagues.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Reflection task - how FAIR are your methods and software?
 
-This activity should take 10 minutes
+This activity should take 15 minutes
+
+**Methods**
+Key questions:
+
+- How well documented are your lab protocols?
+- Could your experiments easily be reproduced if needed?
+- Are any specific equipment or assays used?
+
+**Software**
+
+The University of Surrey has developed [Six steps guidance for reproducible research software](https://docs.pages.surrey.ac.uk/research_software/guides/_pages/reproducible_software.html#guides-reproducible-software)
+
+How many of your projects align with all 6 steps?
+
+What actions do you need to take to improve the FAIRness of your software?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Use `.md` files for episodes when you want static content
-- Use `.Rmd` files for episodes when you need to generate output
-- Run `sandpaper::check_lesson()` to identify any issues with your lesson
-- Run `sandpaper::build_lesson()` to preview your lesson locally
-
+- FAIR principles apply to methods and software
+- Transparency in processes aide reproducibility
+- Checklists and automated tools can help assess FAIRness of software
+  
 ::::::::::::::::::::::::::::::::::::::::::::::::
