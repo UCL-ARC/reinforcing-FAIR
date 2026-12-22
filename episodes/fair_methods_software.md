@@ -33,7 +33,7 @@ Clearly defined and maintained experimental protocols and the use of electronic 
 
 In addition to recording what we have done, we can also document what we intend to do. By predefining how we intend to analyse our results, we can reduce the risk of [p-hacking](https://embassy.science/wiki/Theme:6b584d4e-2c9d-4e27-b370-5fbdb983ab46) or being guiding by our interaction with Gen AI enabled research tools.
 
-Pre-registration 
+Pre-registration enables researchers to pre-declare their experimental protocol and/or data analysis plans. These are often hosted on dedicated platforms, these can be embargoed (private) until a specified date or published (public) and issued a DOI. This makes your methods findable and accessible in addition to reproducible. Pre-registered protocols are not fixed and can be amended. These are tracked alongside the reasons for amendment increasing overall transparency and trustworthiness to the research process. Example platforms for registration are [OSF](https://osf.io/) and [Protocols.io](https://www.protocols.io/).
 
 ::::::::::::::::::::::::::::::::::::: instructor
 
