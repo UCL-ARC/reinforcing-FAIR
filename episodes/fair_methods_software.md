@@ -67,7 +67,7 @@ Ask each pair/small group to share one thing that stands out to them re: preregi
 
 ## Why make software FAIR?
 
-To add
+Software can play multiple roles in the research process. It can be a key part of our methodology, data analysis process or data visualisation tooling. Changes in software versions, packages and compiler capabilities can change software behaviour or its ability to run over time. 
 
 ::::::::::::::::::::::::::::::::::::: discussion 
 
