@@ -6,9 +6,9 @@ exercises: 30 # exercise time in minutes
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- tbc
-- tbc
-- tbc
+- Why should methods and software be FAIR?
+- How do I assess the FAIRness of my software?
+- How can I improve the FAIRness of my methods and software?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
