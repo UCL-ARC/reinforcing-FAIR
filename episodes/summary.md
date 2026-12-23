@@ -6,8 +6,8 @@ exercises: 35 # exercise time in minutes
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- tbc
-
+- How can FAIR help prevent single points of failure?
+- How do I embed FAIR in my daily practice?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -107,9 +107,8 @@ This activity should take 10 minutes
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Use `.md` files for episodes when you want static content
-- Use `.Rmd` files for episodes when you need to generate output
-- Run `sandpaper::check_lesson()` to identify any issues with your lesson
-- Run `sandpaper::build_lesson()` to preview your lesson locally
+- FAIR in an ongoing practice
+- FAIR supports research integrity
+- FAIR can support open practices, but does not require openness
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
