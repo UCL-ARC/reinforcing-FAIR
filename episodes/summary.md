@@ -60,6 +60,9 @@ There are overlaps with the FAIR principles in the key steps of how Open Researc
 
 Revisiting our scenario, Ali needs to be able to find and access key information about the study. They may need access to data sets that are compatible with the tools they have access to. They will also need to be able to reuse any software or research protocols. Within this context replication and further use would be within the confines of the study team or broader research group under the PI. Aligning with the FAIR principles but not necessarily with Open Research.
 
+- [Open Science: Guide to FAIR](https://openscience.eu/article/infrastructure/guide-fair-principles)
+- [Turing Way: Open Research](https://book.the-turing-way.org/reproducible-research/open/)
+
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Think, pair, share - "as closed as necessary, as open as possible"
@@ -75,14 +78,30 @@ In pairs:
 
 ## Embedding FAIR into daily practice
 
-to be added 
+The FAIR Principles can seem quite daunting initially. However, small acts embedded into daily practice can make a big difference. 
+
+These can include:
+
+- Version control
+- Recording key decisions
+- Documenting experimental protocols / methods
+- Using shared tooling and standardised file formats
+- Store objects in a shared location
+
+What would happen of you or a member of your team was unexpectedly available?
+
+What would you need to have available to verify a result 6 months after publication?
+
+FAIR principles help us help our future selves but also to help us align with the key tenets of research integrity.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Postcard to future self - FAIR actions committed to, revisit in 6 weeks
+## Postcard to future self 
 
 This activity should take 10 minutes
 
+- What FAIR actions are will you commit to embedding over the next 6 weeks?
+- Set yourself a calendar to review your commitments
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
