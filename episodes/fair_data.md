@@ -1,14 +1,14 @@
 ---
 title: "FAIR Data"
-teaching: 10 # teaching time in minutes
+teaching: 15 # teaching time in minutes
 exercises: 30 # exercise time in minutes
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- tbc
-- tbc
-- tbc
+- What constitutes data?
+- What are the FAIR principles?
+- How can I assess the FAIRness of my data?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -31,6 +31,8 @@ These data objects should be:
 - Accessible
 - Interoperable
 - Reusable
+
+Well written [data management plans](https://book.the-turing-way.org/reproducible-research/rdm/rdm-dmp/) can help embed FAIR principles from the start of a project. It is important that these are "living" documents, updated to reflect the actual activities relating to data collection and management, and are used to inform working practices.
 
 Data themselves are cultural objects. As such they are neither objective nor apolitical. Before using any data objects we need to understand the contexts in which they were created. Including the decision making process around what has been captured, what was excluded and why. This helps us understand the limitations of the data and if there are any biases we should be mindful of. Good metadata should include this information.
 
@@ -73,14 +75,24 @@ To be Reusable:
   - R1.2. (meta)data are associated with detailed provenance
   - R1.3. (meta)data meet domain-relevant community standards
 
-However, a number of tools have been developed to 
+However, a number of tools have been developed to help evaluate the FAIRness of data. 
+
+These include:
+- [Fairdata.fi: Data Management Checklist](https://www.fairdata.fi/en/data-management-checklist/)
+- [FAIR Impact: FAIR Assessment tools](https://fair-impact.eu/fair-assessment-tools)
+- [Australian Research Data Commons: FAIR Data Self-Assessment Tool](https://ardc.edu.au/resource/fair-data-self-assessment-tool/)
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Evaluate a data set
 
-Adjust timing
+This activity should take about 15 minutes
 
+Choose a data set from the [UCL Research Data Repository](https://rdr.ucl.ac.uk/).
+
+Using the [ARDC FAIR data self-assessment tool](https://ardc.edu.au/resource/fair-data-self-assessment-tool/), assess the FAIRness of the data set.
+
+Compare your findings with your neighbour. Are there any similarities or differences?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -100,14 +112,18 @@ There are degrees of openness. Open data can be licenced under and [Open Governm
 
 This activity should take 10 minutes
 
+Let's now turn our attention to your research data objects. 
+
+These can be either primary sources that you are collecting/generating or secondary sources that you are reusing.
+
+How FAIR are your data objects?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Use `.md` files for episodes when you want static content
-- Use `.Rmd` files for episodes when you need to generate output
-- Run `sandpaper::check_lesson()` to identify any issues with your lesson
-- Run `sandpaper::build_lesson()` to preview your lesson locally
+- Data are cultural objects
+- Checklists can help you assess the FAIRness of your data
+- Data management plans support FAIR
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
