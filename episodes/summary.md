@@ -1,7 +1,7 @@
 ---
 title: "Summary"
 teaching: 10 # teaching time in minutes
-exercises: 30 # exercise time in minutes
+exercises: 35 # exercise time in minutes
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
@@ -18,26 +18,47 @@ exercises: 30 # exercise time in minutes
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-## FAIR and research integrity revisited
+## Introduction
 
-To be added
+Imagine the following scenario:
 
-::::::::::::::::::::::::::::::::::::: challenge 
+Ali is a Research Assistant and has recently joined a new study. The team on this study is small, comprising solely of Ali and a Research Associate. Unexpectedly, the Research Associate leading the study is unavailable for an unknown period of time. The Primary Investigator has asked Ali to pick up where the Research Associate has left off.
 
-## Retraction case study
+What does Ali need to know and to be available to them to continue the study?
 
-This activity should take 10 minutes
+::::::::::::::::::::::::::::::::::::: discussion 
 
-Add prompt questions
+## Research continuation
 
+This activity should take 15 minutes
+
+In small groups consider the scenario above, and answer the question: 
+
+What does Ali need to know and to be available to them to continue the study?
+
+Bring the group together to discuss what is needed for continuation.
+
+Group prompts: 
+
+- Would having FAIR practices embedded in daily practices help Ali in this scenario?
+- What are the risks to the study if these items are not available?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## FAIR vs open revisited
 
-to add
+Let's remind ourselves of the FAIR principles:
 
+- **Findable**: Objects and metadata should be easy to locate for both humans and machines. This involves assigning globally unique and persistent identifiers, providing rich metadata, and registering or indexing data in searchable resources.
+- **Accessible**: Once found, objects should be retrievable using standardised protocols. This includes ensuring that metadata remains accessible even if the data itself is no longer available.
+- **Interoperable**: Objects should be compatible with other objects and tools. This requires using standardised vocabularies and formats, facilitating integration with other data sources.
+- **Reusable**: Objects should be well-described and documented to allow for replication and further use. This entails clear licensing, detailed provenance information, and adherence to community standards.
 
+Let's know compare this with the definition of Open Research, as given by the Organisation for Economic Co-operation and Development (OECD). Open Research is the practice of making “the primary outputs of publicly funded research results – publications and the research data – publicly accessible in a digital format with no or minimal restriction.”
+
+There are overlaps with the FAIR principles in the key steps of how Open Research can be achieved, but they are subtly different. 
+
+Revisiting our scenario, Ali needs to be able to find and access key information about the study. They may need access to data sets that are compatible with the tools they have access to. They will also need to be able to reuse any software or research protocols. Within this context replication and further use would be within the confines of the study team or broader research group under the PI. Aligning with the FAIR principles but not necessarily with Open Research.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -49,10 +70,10 @@ In pairs:
 - spend 2 minutes thinking about what FAIR means to you
 - spend 5 minutes discussing with your partner
 - share back your definition to the group
+
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-
-## Easy wins
+## Embedding FAIR into daily practice
 
 to be added 
 
